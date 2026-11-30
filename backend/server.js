@@ -6,6 +6,7 @@ import dotenv from "dotenv";
 import connectDB from "./config/db.js";
 import authRoutes from "./routes/authRoutes.js";
 import adminRoutes from "./routes/adminRoutes.js";
+import path from "path";
 dotenv.config();
 
 const app = express();
@@ -14,10 +15,8 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Home route
-app.get("/", (req, res) => {
-    res.send("Welcome to Campus Lost and Found Portal!");
-});
+// Serve frontend files
+app.use(express.static(path.join(process.cwd(), "frontend")));
 
 // Health check
 app.get("/api/health", (req, res) => {
