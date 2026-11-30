@@ -1,0 +1,134 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+header {
+    background-color: #183b65;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.hero {
+    background-color: #dceeff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    color: #183b65;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+main section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 30px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #183b65;
+    margin-bottom: 20px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+button {
+    background-color: #183b65;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #285b91;
+}
+
+#itemsList {
+    margin-top: 20px;
+}
+
+.item-card {
+    background-color: #f4f7fb;
+    border-left: 5px solid #183b65;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #183b65;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+#message {
+    text-align: center;
+    margin: 20px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    main section {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
